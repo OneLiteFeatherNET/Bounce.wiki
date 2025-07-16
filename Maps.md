@@ -15,6 +15,9 @@ For example:
 
 📸 The included images show the second variant.
 
+![2025-07-16_19 19 06](https://github.com/user-attachments/assets/2cc54f84-b63b-47ae-be36-f08cc986b24e)
+
+
 ✅ Make sure the transition between these two areas is designed **clearly** and **logically**.
 
 ## 📏 Size and Gameplay Area
